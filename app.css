@@ -531,3 +531,5 @@ html[data-theme=dark] .prod-mark{color:rgba(255,255,255,.22)}
 
 .cc.wide .cv-chip,.cc.wide .cv-tag,.cc.wide .cv-num{display:none}
 html[dir=rtl] .k,html[dir=rtl] .hd-k,html[dir=rtl] .cv-tag{letter-spacing:.02em}
+.cc-m{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;display:block}
+.cc-m .dot{display:inline-block;margin:0 5px 2px;vertical-align:middle}
